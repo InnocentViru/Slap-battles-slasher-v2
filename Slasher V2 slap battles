@@ -1,3 +1,11 @@
+local args = {
+    [1] = "setup"
+}
+
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Hexa"):FireServer(unpack(args))
+
+
+
 
 -- Define the target position
 local targetPosition = Vector3.new(-10.57323932647705, -5.207256317138672, 5.755485534667969) -- Change these coordinates to your desired location
